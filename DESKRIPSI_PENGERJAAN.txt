@@ -1,9 +1,9 @@
 SIMPEL RT — DESKRIPSI PENGERJAAN
 ================================
 
-Nama       : [Nama Lengkap]
-NIP        : [NIP, jika ada]
-Email      : [Email]
+Nama       : [Raihan Ilham Habibi]
+NIk        : [3173011312020011]
+Email      : [raihanhasanuddin151@gmail.com]
 Posisi     : Staff AI Programmer
 
 SIMPEL RT adalah aplikasi inventaris perlengkapan Rumah Tangga RSUD Cengkareng.
