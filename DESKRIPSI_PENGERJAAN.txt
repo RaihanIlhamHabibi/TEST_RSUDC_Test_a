@@ -1,0 +1,38 @@
+SIMPEL RT — DESKRIPSI PENGERJAAN
+================================
+
+Nama       : [Nama Lengkap]
+NIP        : [NIP, jika ada]
+Email      : [Email]
+Posisi     : Staff AI Programmer
+
+SIMPEL RT adalah aplikasi inventaris perlengkapan Rumah Tangga RSUD Cengkareng.
+Aplikasi menyatukan data dan foto barang, sehingga pencatatan, pencarian, serta
+pembuatan rekap dapat dilakukan dari satu tempat.
+
+Fitur yang tersedia:
+- Login dengan akun demo.
+- Dashboard ringkasan jenis, unit, kategori, nilai inventaris, dan kondisi barang.
+- Tambah, lihat, ubah, dan hapus barang beserta unggah foto.
+- Pencarian dan filter berdasarkan nama, kode, lokasi, kategori, dan kondisi.
+- Pengelolaan kategori, label QR untuk dicetak, dan ekspor rekap CSV.
+- Data contoh melalui database seeder agar aplikasi mudah didemokan.
+
+Teknologi: Laravel 13, PHP 8.3, MySQL, Blade, Bootstrap 5, dan Eloquent ORM.
+
+AI digunakan sebagai asisten coding untuk membantu meninjau dan memperbaiki
+implementasi aplikasi. Implementasi pada folder tes ini dikerjakan dengan
+bantuan Copilot SDK di VS Code.
+
+Cara demo singkat:
+1. Siapkan database MySQL bernama simplert dan atur koneksi pada file .env.
+2. Jalankan: composer install
+3. Jalankan: php artisan key:generate
+4. Jalankan: php artisan migrate --seed
+5. Jalankan: php artisan storage:link
+6. Jalankan: php artisan serve --host=127.0.0.1 --port=8001
+7. Buka http://127.0.0.1:8001 dan masuk dengan akun:
+   Email    : admin@simplert.test
+   Password : password
+
+Catatan: ganti data identitas di bagian atas sebelum mengumpulkan.
